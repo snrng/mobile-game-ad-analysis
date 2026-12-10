@@ -1,0 +1,104 @@
+
+======== SAMPLE SIZE
+ads in Ad Log: 49
+{'Toon Blast': 10, 'Royal Kingdom': 9, 'Candy Crush Soda Saga': 7, 'Match Factory': 7, 'Match Villains': 4, 'Police Escape': 5, 'Word Tiles': 7}
+
+======== PER GAME (sample)
+
+Toon Blast (Peak): n=10, active=5
+  hook      : {'Fail / mistake': 6, 'Character / story': 3, 'Satisfying gameplay': 1}
+  gameplay  : {'Real gameplay - in-game event / side mode': 6, 'Mixed': 3, 'Real gameplay - core loop': 1}
+  CTA       : {'PLAY': 10}
+  landing   : {'itunes.apple.com': 9, 'play.google.com': 1}
+  length    : [30, 30, 30, 30, 60, 60, 60, 60, 60, 120]
+  days run  : [3, 10, 10, 10, 10, 15, 16, 23, 23, 32] median 12.5
+  headlines : {'Can You Blast All the Cubes? Challenge Yourself Now': 10}
+
+Royal Kingdom (Dream Games): n=9, active=5
+  hook      : {'Fail / mistake': 9}
+  gameplay  : {'Real gameplay - in-game event / side mode': 5, 'Mixed': 4}
+  CTA       : {'PLAY NOW!': 8, 'Play game': 1}
+  landing   : {'(not shown)': 8, 'apps.apple.com': 1}
+  length    : [30, 30, 30, 59, 60, 60, 60, 119, 119]
+  days run  : [0, 2, 4, 16, 24, 52, 54, 56, 56] median 24
+  headlines : {'This game is going viral! 🔥': 9}
+
+Candy Crush Soda Saga (King): n=7, active=3
+  hook      : {'Satisfying gameplay': 1, 'Challenge / puzzle teaser': 5, 'Other': 1}
+  gameplay  : {'Real gameplay - core loop': 7}
+  CTA       : {'Install now': 3, 'Play game': 3, 'See The Details': 1}
+  landing   : {'(not shown)': 1, 'apps.apple.com': 2, 'play.google.com': 4}
+  length    : [30, 30, 30, 30, 59, 59, 120]
+  days run  : [11, 39, 39, 98, 129, 129, 130] median 98
+  headlines : {'Can you complete all the moves?🍭': 2, 'Can you complete all the moves? 🏆': 5}
+
+Match Factory (Peak): n=7, active=4
+  hook      : {'Satisfying gameplay': 2, 'Fail / mistake': 4, 'Social proof / reaction': 1}
+  gameplay  : {'Fake gameplay': 3, 'Real gameplay - in-game event / side mode': 1, 'Mixed': 2, 'Real gameplay - core loop': 1}
+  CTA       : {'Install now': 5, '(not coded)': 1, 'Play game': 1}
+  landing   : {'itunes.apple.com': 4, '(not shown)': 1, 'play.google.com': 2}
+  length    : [30, 30, 30, 30, 40, 60, 60]
+  days run  : [2, 14, 16, 16, 19, 41, 43] median 16
+  headlines : {'🧩 Match the same items and relax with Match Factory! Start playing today 🚀': 5, '🤩 Match, clear the board and relax! Play Match Factory now 🧩': 1}
+
+Match Villains (Good Job Games): n=4, active=3
+  hook      : {'Challenge / puzzle teaser': 1, 'Fail / mistake': 2, '(not coded)': 1}
+  gameplay  : {'Real gameplay - in-game event / side mode': 3, 'Real gameplay - core loop': 1}
+  CTA       : {'Install now': 4}
+  landing   : {'itunes.apple.com': 3, 'play.google.com': 1}
+  length    : [57, 58, 59, 59]
+  days run  : [3, 6, 6, 6] median 6.0
+  headlines : {'Match the villains, clear the board! 🦹': 3, 'Brand New Puzzle Game 🥳': 1}
+
+Police Escape (Good Job Games): n=5, active=3
+  hook      : {'Fail / mistake': 3, 'Character / story': 1, 'Satisfying gameplay': 1}
+  gameplay  : {'Real gameplay - core loop': 2, 'Mixed': 3}
+  CTA       : {'Play game / No ads and free': 1, 'Install now': 3, 'Play game': 1}
+  landing   : {'itunes.apple.com': 3, 'play.google.com': 2}
+  length    : [28, 32, 32, 42, 44]
+  days run  : [49, 64, 129, 143, 144] median 129
+  headlines : {'Brand New Puzzle Game 🥳\nGet hooked on addictive gameplay & hours of fun!\nEasy to play, hard to put down! 🤯\nChallenge yourself now and unlock excitement!': 1, 'Brand New Puzzle Game 🥳\nNo In-App Purchases Needed to Escape the Police 🚔': 1}
+
+Word Tiles (Agave Games): n=7, active=7
+  hook      : {'Social proof / reaction': 2, '(not coded)': 4, 'Character / story': 1}
+  gameplay  : {'Real gameplay - core loop': 4, '(not coded)': 1, 'Fake gameplay': 1, 'Real gameplay - in-game event / side mode': 1}
+  CTA       : {'Play game': 6, '(not coded)': 1}
+  landing   : {'play.google.com': 3, '(not shown)': 1, 'itunes.apple.com': 3}
+  length    : [32, 54, 60, 60, 60, 60, 60]
+  days run  : [3, 8, 16, 42, 46, 46, 66] median 42
+  headlines : {'🔥 Most people find 8 words. Sharp minds find 12. Only 3% find all 15. 🧶 Take the test from your favourite armchair and see how you do. Free to play, no Wi-Fi needed. ☕': 5, '🏔️ Think your vocabulary is still as sharp as ever? 🌲 Only 4% of players can find all 14 words in this puzzle. Take the challenge, then comment how many you found. 🌿 Free to download, over 10,000 levels.': 2}
+
+======== ALL ADS
+hook coded: 44 of 49 {'Fail / mistake': 24, 'Character / story': 5, 'Satisfying gameplay': 5, 'Challenge / puzzle teaser': 6, 'Other': 1, 'Social proof / reaction': 3, '(not coded)': 5}
+Fail / mistake: 24 of 44 = 55%; games with a Fail tag: ['Match Factory', 'Match Villains', 'Police Escape', 'Royal Kingdom', 'Toon Blast']
+gameplay coded: 48 {'Real gameplay - in-game event / side mode': 16, 'Mixed': 12, 'Real gameplay - core loop': 16, 'Fake gameplay': 4, '(not coded)': 1}
+not core loop: 32 of 48
+on-screen text contains FAIL: 24 {'Toon Blast': 10, 'Royal Kingdom': 8, 'Match Villains': 2, 'Police Escape': 4}
+hook not coded: [('Match Villains', '1158455747141845'), ('Word Tiles', '1113968997991232'), ('Word Tiles', '1422997289156821'), ('Word Tiles', '2183655635553178'), ('Word Tiles', '28485560534436310')]
+landing not shown: 11 {'Royal Kingdom': 8, 'Candy Crush Soda Saga': 1, 'Match Factory': 1, 'Word Tiles': 1}
+retag column filled: 0
+length near 30s (28-32): 19; near 60s (57-60): 22; together 41 of 49
+
+======== LONGEST-RUNNING ADS IN SAMPLE (>= 129 days)
+Police Escape 1380285960683894 Active 144 | Fail / mistake | Real gameplay - core loop
+Police Escape 1340511387527988 Active 143 | Character / story | Mixed
+Candy Crush Soda Saga 27403534775966865 Inactive 130 | Other | Real gameplay - core loop
+Candy Crush Soda Saga 2208902219958701 Inactive 129 | Challenge / puzzle teaser | Real gameplay - core loop
+Candy Crush Soda Saga 1031131102699582 Inactive 129 | Challenge / puzzle teaser | Real gameplay - core loop
+Police Escape 1489667359583279 Inactive 129 | Satisfying gameplay | Real gameplay - core loop
+max days in sample: {'Match Villains': 6, 'Match Factory': 43}
+
+======== LIBRARY PULL, 7 DEC 2026 (from data/library_pull_2026-12-07.csv)
+Toon Blast             active=132  new=106  share_new=80% multi=0% <=35s=57% 36-65s=41% oldest=2026-10-21
+Royal Kingdom          active=329  new=142  share_new=43% multi=69% <=35s=25% 36-65s=72% oldest=2026-09-21
+Candy Crush Soda Saga  active=47   new=0    share_new=0% multi=53% <=35s=45% 36-65s=55% oldest=2026-10-15
+Match Factory          active=139  new=122  share_new=88% multi=78% <=35s=64% 36-65s=35% oldest=2026-08-11
+Match Villains         active=26   new=26   share_new=100% multi=88% <=35s=0% 36-65s=100% oldest=2026-12-01
+Police Escape          active=120  new=9    share_new=8% multi=36% <=35s=85% 36-65s=15% oldest=2026-06-02
+Word Tiles             active=632  new=436  share_new=69% multi=0% <=35s=1% 36-65s=99% oldest=2026-10-02
+
+======== TOON BLAST US POOL, 23 NOV 2026 (tab 'Toon Blast US pool')
+ads in pool: 126 unique: 126
+started on/after 24 Oct: 66
+length 30s: 38 | 60s: 78 | share <=35s: 30%
+landing not shown: 29

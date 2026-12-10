@@ -1,0 +1,206 @@
+## Sheet name: Ad Log
+Game,Studio,Genre,Library ID,Activity (Active / Inactive),Start date,End date (inactive ads),Date collected,Days running,Hook type,First 3 seconds (what happens),On-screen text,Gameplay shown,CTA,Length (sec),Landing link,"Re-tag (blind, day 2)",Notes,Ad copy (from Library: headline | body)
+Toon Blast,Peak,Match-3,1134885992274075,Active,2026-11-13,,2026-11-23,10,Fail / mistake,"shows a scenario (like save the bear) and the gameplay, a hand makes a move at 0.4",FAIL and the game logo,Real gameplay - in-game event / side mode,PLAY,120,itunes.apple.com,,Random pick. Days running = start date to date collected. Landing domain only.,Can You Blast All the Cubes? Challenge Yourself Now | Can you do better next? Challenge a new challenge!
+Toon Blast,Peak,Match-3,1472297758128555,Active,2026-11-13,,2026-11-23,10,Fail / mistake,"shows a scenario (like save the bear) and the gameplay, a hand makes a move at 0.4",FAIL and the game logo,Real gameplay - in-game event / side mode,PLAY,30,itunes.apple.com,,Random pick. Days running = start date to date collected. Landing domain only.,Can You Blast All the Cubes? Challenge Yourself Now | Can you do better next? Challenge a new challenge!
+Toon Blast,Peak,Match-3,2214244269304889,Active,2026-10-22,,2026-11-23,32,Character / story,"man enters a dark alley, ""toon blast"" echoed (a monster is seen holding a paper with ads written on it and the man got scared 0.7-0.9)",FAIL and the game logo,Mixed,PLAY,60,play.google.com,,Random pick. Days running = start date to date collected. Landing domain only.,Can You Blast All the Cubes? Challenge Yourself Now | Can you do better next? Challenge a new challenge!
+Toon Blast,Peak,Match-3,1453161312926469,Active,2026-11-20,,2026-11-23,3,Fail / mistake,"shows a scenario (like save the bear) and the gameplay, a hand makes a move",FAIL and the game logo,Real gameplay - in-game event / side mode,PLAY,60,itunes.apple.com,,Random pick. Days running = start date to date collected. Landing domain only.,Can You Blast All the Cubes? Challenge Yourself Now | Can you do better next? Challenge a new challenge!
+Toon Blast,Peak,Match-3,1670360891374142,Active,2026-11-13,,2026-11-23,10,Fail / mistake,shows a scenario (bear got trapped),FAIL and the game logo,Real gameplay - in-game event / side mode,PLAY,60,itunes.apple.com,,Random pick. Days running = start date to date collected. Landing domain only.,Can You Blast All the Cubes? Challenge Yourself Now | Can you do better next? Challenge a new challenge!
+Toon Blast,Peak,Match-3,1895288684832698,Inactive,2026-10-21,2026-11-06,2026-11-23,16,Character / story,man plays toonblast on his phone and talks about it,FAIL and the game logo,Mixed,PLAY,60,itunes.apple.com,,Random pick. Days running = start date to end date. Landing domain only.,Can You Blast All the Cubes? Challenge Yourself Now | Can you do better next? Challenge a new challenge!
+Toon Blast,Peak,Match-3,1704384327949759,Inactive,2026-10-21,2026-11-05,2026-11-23,15,Character / story,two men talk about toonblast,FAIL and the game logo,Mixed,PLAY,60,itunes.apple.com,,Random pick. Days running = start date to end date. Landing domain only.,Can You Blast All the Cubes? Challenge Yourself Now | Can you do better next? Challenge a new challenge!
+Toon Blast,Peak,Match-3,29658474680421533,Inactive,2026-10-21,2026-11-13,2026-11-23,23,Fail / mistake,"shows a scenario (like save the bear) and the gameplay, a hand makes a move",FAIL and the game logo,Real gameplay - in-game event / side mode,PLAY,30,itunes.apple.com,,Random pick. Days running = start date to end date. Landing domain only.,Can You Blast All the Cubes? Challenge Yourself Now | Can you do better next? Challenge a new challenge!
+Toon Blast,Peak,Match-3,2423268521820122,Inactive,2026-10-21,2026-11-13,2026-11-23,23,Fail / mistake,"shows a scenario (like save the bear) and the gameplay, a hand makes a move (halloween special)",FAIL and the game logo,Real gameplay - in-game event / side mode,PLAY,30,itunes.apple.com,,Random pick. Days running = start date to end date. Landing domain only.,Can You Blast All the Cubes? Challenge Yourself Now | Can you do better next? Challenge a new challenge!
+Toon Blast,Peak,Match-3,3295337650658143,Inactive,2026-10-21,2026-10-31,2026-11-23,10,Satisfying gameplay,real gameplay (halloween special),FAIL and the game logo,Real gameplay - core loop,PLAY,30,itunes.apple.com,,Random pick. Days running = start date to end date. Landing domain only.,Can You Blast All the Cubes? Challenge Yourself Now | Can you do better next? Challenge a new challenge!
+Royal Kingdom,Dream Games,Match-3,1501811651705496,Active,2026-09-28,,2026-11-23,56,Fail / mistake,"shows a scenario (save the king) and the gameplay, a hand makes a move",FAIL and the game logo,Real gameplay - in-game event / side mode,PLAY NOW!,30,,,"Random pick. Days = start to date collected. Multi-version ad: dates cover the whole ad, length is for the version shown; CTA and landing not shown in the list.",This game is going viral! 🔥
+Royal Kingdom,Dream Games,Match-3,1126309483064773,Active,2026-09-30,,2026-11-23,54,Fail / mistake,"shows a scenario (save the king) and the gameplay, a hand makes a move",FAIL and the game logo,Real gameplay - in-game event / side mode,PLAY NOW!,59,,,"Random pick. Days = start to date collected. Multi-version ad: dates cover the whole ad, length is for the version shown; CTA and landing not shown in the list.",This game is going viral! 🔥
+Royal Kingdom,Dream Games,Match-3,1462665405811539,Active,2026-10-30,,2026-11-23,24,Fail / mistake,character in game is stuck (no gameplay or board is shown),FAIL and the game logo,Real gameplay - in-game event / side mode,PLAY NOW!,60,,,"Random pick. Days = start to date collected. Multi-version ad: dates cover the whole ad, length is for the version shown; CTA and landing not shown in the list.",This game is going viral! 🔥
+Royal Kingdom,Dream Games,Match-3,3006318829706848,Active,2026-10-02,,2026-11-23,52,Fail / mistake,character in game is stuck (no gameplay but board is shown),FAIL and the game logo,Real gameplay - in-game event / side mode,PLAY NOW!,30,,,"Random pick. Days = start to date collected. Multi-version ad: dates cover the whole ad, length is for the version shown; CTA and landing not shown in the list.",This game is going viral! 🔥
+Royal Kingdom,Dream Games,Match-3,2887565714936617,Active,2026-09-28,,2026-11-23,56,Fail / mistake,character runs frpm the snake (3d),FAIL and the game logo,Real gameplay - in-game event / side mode,PLAY NOW!,30,,,"Random pick. Days = start to date collected. Multi-version ad: dates cover the whole ad, length is for the version shown; CTA and landing not shown in the list.",This game is going viral! 🔥
+Royal Kingdom,Dream Games,Match-3,1604701180869724,Inactive,2026-11-11,2026-11-13,2026-11-23,2,Fail / mistake,"snake is seen, and a hand create a tunnel for the king",FAIL and the game logo,Mixed,PLAY NOW!,119,,,"Random pick. Days = start to end date. Multi-version ad: dates cover the whole ad, length is for the version shown; CTA and landing not shown in the list.",This game is going viral! 🔥
+Royal Kingdom,Dream Games,Match-3,1426174713016572,Inactive,2026-11-07,2026-11-11,2026-11-23,4,Fail / mistake,"snake is seen, and a hand create a tunnel for the king",FAIL and the game logo,Mixed,PLAY NOW!,119,,,"Random pick. Days = start to end date. Multi-version ad: dates cover the whole ad, length is for the version shown; CTA and landing not shown in the list.",This game is going viral! 🔥
+Royal Kingdom,Dream Games,Match-3,1632700064901843,Inactive,2026-10-27,2026-11-12,2026-11-23,16,Fail / mistake,snake and king is seen,FAIL and the game logo,Mixed,PLAY NOW!,60,,,"Random pick. Days = start to end date. Multi-version ad: dates cover the whole ad, length is for the version shown; CTA and landing not shown in the list.",This game is going viral! 🔥
+Royal Kingdom,Dream Games,Match-3,4662229043996769,Inactive,2026-11-11,2026-11-11,2026-11-23,0,Fail / mistake,"snake is seen, and a hand cleans (?) a tunnel for the king",,Mixed,Play game,60,apps.apple.com,,Random pick. Days = start to end date. Landing domain only.,This game is going viral! 🔥
+
+Candy Crush Soda Saga,King,Match-3,1668374284856009,Active,2026-10-15,,2026-11-23,39,Satisfying gameplay,cartoon hand matches blocks,,Real gameplay - core loop,Install now,59,,,"Random pick. Days = start to date collected. Multi-version ad: dates cover the whole ad, length is for the version shown; landing not shown in the list.",Can you complete all the moves?🍭
+Candy Crush Soda Saga
+Candy Crush Soda Saga,King,Match-3,1589247789081260,Active,2026-11-12,,2026-11-23,11,Challenge / puzzle teaser,candy crush logo and game board,PLAY NOW and logo,Real gameplay - core loop,Install now,30,apps.apple.com,,hook: gameplay teaser but also satisfying play (hand plays the game correctly),Can you complete all the moves? 🏆
+Candy Crush Soda Saga,King,Match-3,2413520096082552,Active,2026-10-15,,2026-11-23,39,Challenge / puzzle teaser,3d sea side scene,"""Free the bears"" & PLAY NOW and logo",Real gameplay - core loop,Install now,59,apps.apple.com,,hook: gameplay teaser but also satisfying play (hand plays the game correctly),Can you complete all the moves?🍭
+Candy Crush Soda Saga,King,Match-3,2208902219958701,Inactive,2026-07-05,2026-11-11,2026-11-23,129,Challenge / puzzle teaser,part of the game board with shimmers,PLAY NOW and logo,Real gameplay - core loop,Play game,30,play.google.com,,"Random pick (5 of the 6 inactive ads in the window). Days = start to end date. Multi-version ad: dates cover the whole ad, length is for the version shown; CTA and landing not shown in the list.",Can you complete all the moves? 🏆
+Candy Crush Soda Saga,King,Match-3,1031131102699582,Inactive,2026-07-05,2026-11-11,2026-11-23,129,Challenge / puzzle teaser,part of the game board with shimmers,PLAY NOW and logo,Real gameplay - core loop,Play game,30,play.google.com,,"Random pick (5 of the 6 inactive ads in the window). Days = start to end date. Multi-version ad: dates cover the whole ad, length is for the version shown; CTA and landing not shown in the list.",Can you complete all the moves? 🏆
+Candy Crush Soda Saga,King,Match-3,2075828356342861,Inactive,2026-08-06,2026-11-12,2026-11-23,98,Challenge / puzzle teaser,game board and hand,"""Save the bears"" & PLAY NOW and logo",Real gameplay - core loop,See The Details,30,play.google.com,,Random pick (5 of the 6 inactive ads in the window). Days = start to end date. Landing domain only. No CTA text captured.,Can you complete all the moves? 🏆
+Candy Crush Soda Saga,King,Match-3,27403534775966865,Inactive,2026-07-05,2026-11-12,2026-11-23,130,Other,celebrity endorsement (Kevin malone from the office is introduces himself),PLAY NOW and logo,Real gameplay - core loop,Play game,120,play.google.com,,celebrity endorsement followed by gameplay,Can you complete all the moves? 🏆
+,,,,,,,,,,,,Real gameplay - in-game event / side mode
+Match Factory,Peak,Triple match,2126794194868786,Active,2026-11-17,,2026-12-01,14,Satisfying gameplay,a hand collects and matches the harvest from the farm,"""Collect the harvest"" &play now and logo",Fake gameplay,Install now,30,itunes.apple.com,,"Random pick. Collected 1 Dec (status as of that date). Days = start to date collected. Multi-version ad: dates cover the whole ad, length is for the version shown; landing not shown in the list.",🧩 Match the same items and relax with Match Factory! Start playing today 🚀
+Match Factory,Peak,Triple match,1033754442987877,Active,2026-10-21,,2026-12-01,41,Fail / mistake,hand plays the real gameplay (matching) to save a girl from a snake,"Try it yourself"" & play now",Real gameplay - in-game event / side mode,,30,,,"Random pick. Collected 1 Dec (status as of that date). Days = start to date collected. Multi-version ad: dates cover the whole ad, length is for the version shown; CTA and landing not shown in the list.",🧩 Match the same items and relax with Match Factory! Start playing today 🚀
+Match Factory,Peak,Triple match,2550328945466069,Active,2026-10-19,,2026-12-01,43,Social proof / reaction,a hand collects the harvest from the farm & a streamer endorse the game,,Fake gameplay,Install now,40,play.google.com,,"Random pick. Collected 1 Dec (status as of that date). Days = start to date collected. Grouped ad (2 ads share this creative). Multi-version ad: dates cover the whole ad, length is for the version shown; landing not shown in the list.",🧩 Match the same items and relax with Match Factory! Start playing today 🚀
+Match Factory,Peak,Triple match,2654672244990668,Active,2026-11-15,,2026-12-01,16,Fail / mistake,hand plays the real gameplay (matching) to save a girl from drowning,"Try it yourself"" & play now",Mixed,Play game,30,play.google.com,,Random pick. Collected 1 Dec (status as of that date). Days = start to date collected. Landing domain only. No ad copy captured.
+
+Match Factory,Peak,Triple match,1619373313247886,Inactive,2026-10-26,2026-10-28,2026-12-01,2,Satisfying gameplay,"a hand clicks and ""matches"" the animals from a farm",play button and logo,Fake gameplay,Install now,60,itunes.apple.com,,"Random pick (inactive, overlapping 23 Oct–23 Nov). Collected 1 Dec. Days = start to end date. Grouped ad (2 ads share this creative). Multi-version ad: dates cover the whole ad, length is for the version shown; landing not shown in the list.",🧩 Match the same items and relax with Match Factory! Start playing today 🚀
+Match Factory,Peak,Triple match,1076236521997794,Inactive,2026-10-07,2026-10-23,2026-12-01,16,Fail / mistake,real gameplay playing,"Try it yourself"" & play now",Real gameplay - core loop,Install now,60,itunes.apple.com,,"Random pick (inactive, overlapping 23 Oct–23 Nov). Collected 1 Dec. Days = start to end date. Grouped ad (2 ads share this creative). Multi-version ad: dates cover the whole ad, length is for the version shown; landing not shown in the list.",🧩 Match the same items and relax with Match Factory! Start playing today 🚀
+Match Factory,Peak,Triple match,1088266780690835,Inactive,2026-11-04,2026-11-23,2026-12-07,19,Fail / mistake,a boulder falls on to a seaside and a character flies,"Try it yourself"" & play now",Mixed,Install now,30,itunes.apple.com,,real game play mixed with fake mni game,"🤩 Match, clear the board and relax! Play Match Factory now 🧩"
+
+Match Villains,Good Job Games,Match-3,2087777741781934,Active,2026-12-01,,2026-12-07,6,Challenge / puzzle teaser,a hand cuts the road which a character stand on with scissors,PLAY NOW and logo,Real gameplay - in-game event / side mode,Install now,57,itunes.apple.com,,"Random pick from the 9 ads of the Nov 2026 relaunch (window expanded: no ads in 23 Oct–23 Nov). Collected 1 Dec. Days = start to date collected (about 13 hours active at pull). Grouped ad (2 ads share this creative). Multi-version ad: dates cover the whole ad, length is for the version shown; landing not shown in the list. FINDING: Match Villains has only 7 active US video ads, all started 30 Nov; none launched before 23 Oct, so no longevity data. Earlier June 2026 batch ads (all inactive) ran only hours in the examples checked. Ads started after the 23 Oct–23 Nov window.","Match the villains, clear the board! 🦹"
+Match Villains,Good Job Games,Match-3,1114249324985980,Active,2026-12-01,,2026-12-07,6,Fail / mistake,a boulder falls on to a seaside and a character flies,FAIL & PLAY NOW and logo,Real gameplay - in-game event / side mode,Install now,59,itunes.apple.com,,"Random pick from the 9 ads of the Nov 2026 relaunch (window expanded: no ads in 23 Oct–23 Nov). Collected 1 Dec. Days = start to date collected (about 13 hours active at pull). Grouped ad (2 ads share this creative). Multi-version ad: dates cover the whole ad, length is for the version shown; landing not shown in the list. FINDING: Match Villains has only 7 active US video ads, all started 30 Nov; none launched before 23 Oct, so no longevity data. Earlier June 2026 batch ads (all inactive) ran only hours in the examples checked. Ads started after the 23 Oct–23 Nov window.","Match the villains, clear the board! 🦹"
+Match Villains,Good Job Games,Match-3,1617141013049899,Active,2026-12-01,,2026-12-07,6,Fail / mistake,a boulder falls on to a seaside and a character flies,FAIL & PLAY NOW and logo,Real gameplay - in-game event / side mode,Install now,58,itunes.apple.com,,"Random pick from the 9 ads of the Nov 2026 relaunch (window expanded: no ads in 23 Oct–23 Nov). Collected 1 Dec. Days = start to date collected (about 13 hours active at pull). Grouped ad (2 ads share this creative). CTA and landing not shown in the list. FINDING: Match Villains has only 7 active US video ads, all started 30 Nov; none launched before 23 Oct, so no longevity data. Earlier June 2026 batch ads (all inactive) ran only hours in the examples checked. Ads started after the 23 Oct–23 Nov window.","Match the villains, clear the board! 🦹"
+Match Villains,Good Job Games,Match-3,1158455747141845,Inactive,2026-11-25,2026-11-28,2026-12-01,3,,,,Real gameplay - core loop,Install now,59,play.google.com,,OLDEST INACTIVE AD'S CANCEL DATE IS 10.06.2026 ,Brand New Puzzle Game 🥳
+,,,,,,,,,,,,Real gameplay - core loop
+,,,,,,,,,,,,Real gameplay - in-game event / side mode
+
+Police Escape,Good Job Games,Puzzle,1380285960683894,Active,2026-07-02,,2026-11-23,144,Fail / mistake,a hand with a stylus pen clicks on the road and navigate the character to escape from the police,FAIL & PLAY NOW and logo,Real gameplay - core loop,Play game / No ads and free,28,itunes.apple.com,,Random pick. Days = start to date collected. Landing domain only.,"Brand New Puzzle Game 🥳
+Get hooked on addictive gameplay & hours of fun!
+Easy to play, hard to put down! 🤯
+Challenge yourself now and unlock excitement!"
+Police Escape,Good Job Games,Puzzle,1527115079376224,Active,2026-10-05,,2026-11-23,49,Fail / mistake,a hand cuts the road with pizza roller (not the real gameplay ui after this scene goes to real ui),FAIL & PLAY NOW and logo,Mixed,Install now,32,play.google.com,,Random pick. Days = start to date collected. Landing domain only. Ad copy not captured in list.
+Police Escape,Good Job Games,Puzzle,1340511387527988,Active,2026-07-03,,2026-11-23,143,Character / story,a woman (in real life) draw a line on a board with has the game layout on it (after this 4 sec. it goes to the real gameplay),FAIL & PLAY NOW and logo,Mixed,Install now,32,itunes.apple.com,,Random pick. Days = start to date collected. Landing domain only.,"Brand New Puzzle Game 🥳
+No In-App Purchases Needed to Escape the Police 🚔"
+Police Escape,Good Job Games,Puzzle,1710455530255024,Inactive,2026-09-06,2026-11-09,2026-11-23,64,Fail / mistake,"character jumps from a bridge to a circle landing spot (not the real ui & first person style, after this goes to real gameplay ui)",FAIL & PLAY NOW and logo,Mixed,Install now,42,play.google.com,,"Only 3 inactive US video ads exist in the window, so all 3 are included (not random). Days = start to end date. Landing domain only. Ad copy not captured."
+
+Police Escape,Good Job Games,Puzzle,1489667359583279,Inactive,2026-07-02,2026-11-08,2026-11-23,129,Satisfying gameplay,a hand with a stylus pen clicks on the road and navigate the character to escape from the police (plays the game=,PLAY NOW and logo,Real gameplay - core loop,Play game,44,itunes.apple.com,,"Only 3 inactive US video ads exist in the window, so all 3 are included (not random). Days = start to end date. Landing domain only. Ad copy not captured."
+Word Tiles,Agave Games,Word puzzle,1428691166085014,Active,2026-11-07,,2026-11-23,16,Social proof / reaction,a woman plays the game and reacts,PLAY and logo,Real gameplay - core loop,Play game,32,play.google.com,,Random pick from active ads (no inactive ads exist in the window). Days = start to date collected. Landing domain only.,"🔥 Most people find 8 words. Sharp minds find 12. Only 3% find all 15. 🧶 Take the test from your favourite armchair and see how you do. Free to play, no Wi-Fi needed. ☕"
+Word Tiles,Agave Games,Word puzzle,1113968997991232,Active,2026-10-12,,2026-11-23,42,,,,,,60,,,Random pick from active ads (no inactive ads exist in the window). Days = start to date collected. Grouped ad (2 ads share this creative): CTA and landing not shown in the list.,"🔥 Most people find 8 words. Sharp minds find 12. Only 3% find all 15. 🧶 Take the test from your favourite armchair and see how you do. Free to play, no Wi-Fi needed. ☕"
+Word Tiles,Agave Games,Word puzzle,1422997289156821,Active,2026-10-08,,2026-11-23,46,,,,Real gameplay - core loop,Play game,60,itunes.apple.com,,Random pick from active ads (no inactive ads exist in the window). Days = start to date collected. Landing domain only.,"🏔️ Think your vocabulary is still as sharp as ever? 🌲 Only 4% of players can find all 14 words in this puzzle. Take the challenge, then comment how many you found. 🌿 Free to download, over 10,000 levels."
+Word Tiles,Agave Games,Word puzzle,2183655635553178,Active,2026-11-15,,2026-11-23,8,,,,Real gameplay - core loop,Play game,60,play.google.com,,Random pick from active ads (no inactive ads exist in the window). Days = start to date collected. Landing domain only.,"🔥 Most people find 8 words. Sharp minds find 12. Only 3% find all 15. 🧶 Take the test from your favourite armchair and see how you do. Free to play, no Wi-Fi needed. ☕"
+Word Tiles,Agave Games,Word puzzle,28485560534436310,Active,2026-10-08,,2026-11-23,46,,,,Real gameplay - core loop,Play game,54,itunes.apple.com,,Random pick from active ads (no inactive ads exist in the window). Days = start to date collected. Landing domain only.,"🏔️ Think your vocabulary is still as sharp as ever? 🌲 Only 4% of players can find all 14 words in this puzzle. Take the challenge, then comment how many you found. 🌿 Free to download, over 10,000 levels."
+Word Tiles,Agave Games,Word puzzle,2304795120373344,Active,2026-12-04,,2026-12-07,3,Social proof / reaction,a woman plays the game and reacts,Can you find 20+ words? It is harder than you think!,Fake gameplay,Play game,60,itunes.apple.com,,"Only 3 inactive US video ads exist in the window, so all 3 are included (not random). Days = start to end date. Landing domain only. Ad copy not captured.","🔥 Most people find 8 words. Sharp minds find 12. Only 3% find all 15. 🧶 Take the test from your favourite armchair and see how you do. Free to play, no Wi-Fi needed. ☕"
+Word Tiles,Agave Games,Word puzzle,1128483272838384,Active,2026-10-02,,2026-12-07,66,Character / story,"ai voice over starts a story, a spoon breaks a creme brule on the screen (hand then goes to ipad to play the game)",PLAY and logo,Real gameplay - in-game event / side mode,Play game,60,play.google.com,,Random pick from active ads (no inactive ads exist in the window). Days = start to date collected. Landing domain only.,"🔥 Most people find 8 words. Sharp minds find 12. Only 3% find all 15. 🧶 Take the test from your favourite armchair and see how you do. Free to play, no Wi-Fi needed. ☕"
+
+## Sheet name: Hook Types
+Hook type,Definition,Generic example
+Fail / mistake,Shows a bad move or an obvious mistake and invites the viewer to do better.,"Player picks the wrong tile, text reads ""Wrong move"""
+Satisfying gameplay,"Smooth, rewarding gameplay such as combos or big clears, with no story or text prompt.",A chain reaction clears the whole board
+Challenge / puzzle teaser,Poses a question or puzzle the viewer can try to solve while watching.,"""Can you find the hidden item?"""
+Reward / offer,"Leads with free coins, items, a discount or a gift.","""Free coins, play now"""
+Character / story,"Opens with a character, a short scene or humor, then moves to the game.",A character reacts to a problem the game solves
+Before / after,"Shows a transformation or progress, such as a cleared board or a restored room.",A messy room becomes a finished room
+Social proof / reaction,"Uses a creator or player reaction, ratings, rankings or player counts.",A person reacts to winning a level
+Other,Does not fit any option above. Describe it in the Notes column.
+
+"How to tag: choose the hook visible in the first 3 seconds. If two fit, pick the one that appears first and write the second in Notes."
+
+## Sheet name: Toon Blast US pool
+Library ID,Start date,Length (sec),Landing domain (as shown),CTA button,Ads sharing this creative,,Notes on this tab
+1820187022641278,2026-11-10,60,,,2,,"Source: Meta Ad Library, advertiser page Toon Blast, United States, Active ads, Video. 126 ads were loaded on 2026-11-23 (the Library header said about 130)."
+1120462193808451,2026-10-21,60,itunes.apple.com,Install now,,,Every ad shows the headline: Can You Blast All the Cubes? Challenge Yourself Now. The cards that show a landing domain also show the body text: Can you do better next? Challenge a new challenge!
+1096931159902926,2026-10-22,60,play.google.com,Install now,,,"Cards marked in column F (2 or 3 ads share a creative) show no landing domain, CTA or body text in the list view. Those cells are blank because they were not visible, not because the ad has none."
+1816643942870046,2026-10-21,30,itunes.apple.com,Install now,,,"Length is the player length shown on the card, converted to seconds. One ad showed no length. The landing domain is the domain only, not the full URL."
+1637532141160001,2026-10-21,60,itunes.apple.com,Install now,,,Platforms were not captured because the Library shows them as icons only.
+2385454668929000,2026-10-23,30,itunes.apple.com,Install now
+1093463073603959,2026-10-21,60,itunes.apple.com,Install now
+1880962029568824,2026-10-21,30,,,2
+1475101144484452,2026-10-22,30,,,2
+1758637175214810,2026-10-22,60,,,2
+2908112992882025,2026-10-21,60,,,2
+1117411500665857,2026-10-22,60,,,2
+1641361067446177,2026-10-21,60,itunes.apple.com,Install now
+3273530396165033,2026-10-22,30,play.google.com,Install now
+1766919887909674,2026-10-21,60,itunes.apple.com,Install now
+1893817338293564,2026-11-20,60,itunes.apple.com,Install now
+39258028817178217,2026-10-21,60,itunes.apple.com,Install now
+1479537124089662,2026-11-13,30,itunes.apple.com,Install now
+2304266587020191,2026-10-21,30,itunes.apple.com,Install now
+1054418937610862,2026-11-11,60,play.google.com,Install now
+29073817478914849,2026-10-22,54,play.google.com,Install now
+1455238169899388,2026-11-07,60,itunes.apple.com,Install now
+1420618073032476,2026-10-21,60,itunes.apple.com,Install now
+1813004616508895,2026-10-21,60,,,2
+4161091030689291,2026-10-23,60,,,3
+1467463498854740,2026-10-21,60,itunes.apple.com,Install now
+1111954348263766,2026-11-07,60,itunes.apple.com,Install now
+2165632100992707,2026-11-20,60,itunes.apple.com,Install now
+1655731209676874,2026-11-11,60,,,3
+2369717390501577,2026-10-21,60,itunes.apple.com,Install now
+1133329156328867,2026-10-21,60,itunes.apple.com,Install now
+1325282379618187,2026-10-22,60,play.google.com,Install now
+1651101179817069,2026-11-11,30,,,2
+2847423545637817,2026-10-30,30,itunes.apple.com,Install now
+1673295084584831,2026-10-23,60,itunes.apple.com,Install now
+1177974191560432,2026-10-23,30,itunes.apple.com,Install now
+2332261844197542,2026-11-20,60,itunes.apple.com,Install now
+2576568222782353,2026-10-21,60,itunes.apple.com,Install now
+4374792966103392,2026-10-22,60,play.google.com,Install now
+1853443089006593,2026-10-22,30,play.google.com,Install now
+1396038229274968,2026-11-07,60,itunes.apple.com,Install now
+1534323948742873,2026-11-13,30,,,2
+1138728341886930,2026-10-22,60,play.google.com,Install now
+1844971870022001,2026-10-22,30,play.google.com,Install now
+1616941792685584,2026-10-22,60,play.google.com,Install now
+1606959317578363,2026-10-22,60,,,2
+1130383732897005,2026-10-21,60,,,2
+1677302900670324,2026-10-21,60,,,2
+1171888909124547,2026-11-13,30,itunes.apple.com,Install now
+1818953939115978,2026-10-22,30,play.google.com,Install now
+1382665413659136,2026-10-22,60,play.google.com,Install now
+1092304440266717,2026-10-22,60,play.google.com,Install now
+2153747221902854,2026-10-22,60,,,2
+4546170625671811,2026-10-22,60,play.google.com,Install now
+1102694835896753,2026-10-22,60,play.google.com,Install now
+1796458891656136,2026-10-21,56,itunes.apple.com,Install now
+3322296947958282,2026-10-21,60,itunes.apple.com,Install now
+1445007013645631,2026-10-22,60,play.google.com,Install now
+1424255142535944,2026-10-23,60,itunes.apple.com,Install now
+1597129835034927,2026-11-07,60,itunes.apple.com,Install now
+1584214780388451,2026-11-11,60,,,2
+1172991665294471,2026-11-13,60,itunes.apple.com,Install now
+1480827523933528,2026-10-23,60,itunes.apple.com,Install now
+4829089563989780,2026-10-22,60,play.google.com,Install now
+27936588766014927,2026-10-22,60,play.google.com,Install now
+1665327634923060,2026-10-23,60,itunes.apple.com,Install now
+1366472645518889,2026-10-22,60,,,2
+1679533570411969,2026-10-22,60,play.google.com,Install now
+1607479813895172,2026-11-13,30,itunes.apple.com,Install now
+29096317273392343,2026-10-21,60,itunes.apple.com,Install now
+2214244269304889,2026-10-22,60,play.google.com,Install now
+2219514415272627,2026-11-11,60,,,2
+3610792775756880,2026-10-21,60,itunes.apple.com,Install now
+5033531086883291,2026-10-22,30,play.google.com,Install now
+1787119199165189,2026-10-21,60,itunes.apple.com,Install now
+2913542182362174,2026-10-30,30,itunes.apple.com,Install now
+985607221276503,2026-10-22,60,,,2
+1131635055947358,2026-10-22,60,,,2
+1095303620205649,2026-11-11,30,,,2
+2190419265204856,2026-10-21,56,itunes.apple.com,Install now
+1469800381780075,2026-10-21,60,itunes.apple.com,Install now
+1684668993275282,2026-10-30,30,itunes.apple.com,Install now
+2505801479929473,2026-10-30,30,itunes.apple.com,Install now
+2384099615659995,2026-11-13,60,itunes.apple.com,Install now
+1456717199938594,2026-11-13,60,,,2
+1470164114994882,2026-11-13,60,,,2
+1666475078520318,2026-11-07,60,itunes.apple.com,Install now
+1525905332711046,2026-10-30,30,itunes.apple.com,Install now
+1840240647426308,2026-11-07,38,itunes.apple.com,Install now
+1879155796845694,2026-11-20,60,,,2
+2599111350611142,2026-11-20,30,itunes.apple.com,Install now
+2617680688674570,2026-11-07,60,itunes.apple.com,Install now
+2240366663489894,2026-11-13,30,itunes.apple.com,Install now
+1481361563950006,2026-11-20,30,itunes.apple.com,Install now
+2177913722799721,2026-11-07,60,itunes.apple.com,Install now
+1851980759449871,2026-11-20,30,,,2
+1909303763773501,2026-11-13,30,itunes.apple.com,Install now
+1461293169437114,2026-11-13,30,,,2
+2934229923626824,2026-11-20,30,itunes.apple.com,Install now
+1160355483360222,2026-11-20,60,itunes.apple.com,Install now
+1453161312926469,2026-11-20,60,itunes.apple.com,Install now
+1134885992274075,2026-11-13,120,itunes.apple.com,Install now
+1721913636192689,2026-11-20,52,itunes.apple.com,Install now
+2346614532794008,2026-11-13,120,itunes.apple.com,Install now
+2318963258888574,2026-11-13,,itunes.apple.com,Install now
+1683606863147832,2026-11-20,56,itunes.apple.com,Install now
+1472297758128555,2026-11-13,30,itunes.apple.com,Install now
+2194566531429834,2026-11-13,60,itunes.apple.com,Install now
+993811293745974,2026-11-20,60,,,3
+1061654726891510,2026-11-20,30,itunes.apple.com,Install now
+29358066653787904,2026-11-13,60,itunes.apple.com,Install now
+2139879049951311,2026-11-13,30,itunes.apple.com,Install now
+1830196254842959,2026-11-20,30,itunes.apple.com,Install now
+1119183677676540,2026-11-13,30,itunes.apple.com,Install now
+1670360891374142,2026-11-13,60,itunes.apple.com,Install now
+1659716598933770,2026-11-13,60,itunes.apple.com,Install now
+1648380903971352,2026-11-13,60,itunes.apple.com,Install now
+1156163913763793,2026-11-13,30,itunes.apple.com,Install now
+1150574200815927,2026-11-20,60,itunes.apple.com,Install now
+4070071416630354,2026-11-13,60,itunes.apple.com,Install now
+1140082061942820,2026-11-20,30,itunes.apple.com,Install now
+1866594211755556,2026-11-20,60,,,2
+1313848080878556,2026-11-20,30,,,2
+3788048764675540,2026-11-20,30,itunes.apple.com,Install now
+4717029188541170,2026-11-20,59,itunes.apple.com,Install now
+2569106656945212,2026-11-20,60,itunes.apple.com,Install now
